@@ -26,3 +26,9 @@ def train_model(X_train, y_train):
     model.fit(X_train, y_train)
 
     return model
+
+model = RandomForestClassifier(
+    n_estimators=100,
+    max_depth=2,
+    random_state=42
+)
